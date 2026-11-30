@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오늘의 글감 - 단어 하나, 무한한 우주. | 루미 오락실</title>
+<meta name="description" content="단어 하나에서 시작하는 글쓰기, 오늘의 글감을 발견해 보세요.">
+<meta name="author" content="lumimori38">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="루미 오락실">
+<meta property="og:title" content="오늘의 글감 - 단어 하나, 무한한 우주. | 루미 오락실">
+<meta property="og:description" content="단어 하나에서 시작하는 글쓰기, 오늘의 글감을 발견해 보세요.">
+<meta property="og:url" content="https://lumimori38.github.io/today-word/">
+<meta property="og:image" content="https://lumimori38.github.io/today-word/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@lumimori38">
+<meta name="twitter:creator" content="@lumimori38">
+<meta name="twitter:title" content="오늘의 글감 - 단어 하나, 무한한 우주. | 루미 오락실">
+<meta name="twitter:description" content="단어 하나에서 시작하는 글쓰기, 오늘의 글감을 발견해 보세요.">
+<meta name="twitter:image" content="https://lumimori38.github.io/today-word/og-image.png">
+<link rel="canonical" href="https://lumimori38.github.io/today-word/">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#FAF9F6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#FAF9F6;--yellow:#FFF5C2;--yellow-d:#FFE97A;--coral:#FFB8A8;--lilac:#C9B8FF;--mint:#BDE8D4;
+  --ink:#292721;--sub:#8a877e;--line:rgba(41,39,33,.12);
+}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{margin:0;background:var(--bg) url(bg.webp) center/cover no-repeat;color:var(--ink);font:15px/1.55 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+.app{min-height:100dvh;max-width:480px;margin:0 auto;display:flex;flex-direction:column;align-items:center;padding:22px 20px 0}
+
+header{text-align:center}
+h1{margin:0;font:700 26px/1.2 "Noto Sans KR",sans-serif;letter-spacing:-.02em}
+.sub{margin:6px 0 0;font:15px/1.4 "Gowun Dodum",sans-serif;color:var(--ink)}
+.desc{margin:8px 0 0;font-size:12.5px;line-height:1.6;color:var(--sub)}
+
+.stage{position:relative;flex:1;width:100%;min-height:230px;max-height:360px;margin:6px 0 0;display:flex;align-items:center;justify-content:center}
+.stage svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.orbit{fill:none;stroke:var(--line);stroke-width:1}
+.moon{position:absolute;left:0;top:0;pointer-events:none;will-change:transform}
+.twinkle{animation:tw 3.2s ease-in-out infinite}
+@keyframes tw{50%{opacity:.25}}
+
+.planets{position:relative;display:flex;align-items:center;justify-content:center;gap:clamp(10px,4vw,22px)}
+.planet{--s:clamp(150px,46vw,188px);width:var(--s);height:var(--s);border-radius:50%;background:url(planet-main.webp) center/100% 100% no-repeat;z-index:1;display:flex;align-items:center;justify-content:center;position:relative;transition:transform .3s}
+.planet::after{content:"";position:absolute;inset:-9px;border-radius:50%;border:1px solid var(--line)}
+.two .planet{--s:clamp(108px,32vw,136px)}
+.p2{background-image:url(planet-pair.webp)}
+.glow{position:absolute;left:50%;top:50%;width:calc(clamp(150px,46vw,188px) * 2);aspect-ratio:1;background:url(glow.webp) center/contain no-repeat;transform:translate(-50%,-50%);opacity:.45;pointer-events:none}
+.two .glow{width:calc(clamp(108px,32vw,136px) * 3.1)}
+.glow.flash{animation:flash 1.2s ease-out}
+@keyframes flash{30%{opacity:1;transform:translate(-50%,-50%) scale(1.12)}}
+.planet.pulse{animation:pulse .5s ease-out}
+@keyframes pulse{40%{transform:scale(1.06)}}
+.word{text-align:center;font:400 clamp(34px,10vw,44px)/1.2 "Gowun Dodum",sans-serif;letter-spacing:-.01em;white-space:nowrap;opacity:0}
+.two .word{font-size:clamp(24px,7vw,30px)}
+.word.q{color:var(--sub);opacity:.55}
+.word.in{animation:wordIn .6s cubic-bezier(.2,.8,.2,1) forwards}
+.word.out{animation:wordOut .18s ease-in forwards}
+@keyframes wordIn{from{opacity:0;transform:scale(.72);filter:blur(5px)}to{opacity:1;transform:none;filter:none}}
+@keyframes wordOut{from{opacity:1}to{opacity:0;transform:scale(.92)}}
+.plus{position:relative;z-index:1;font:20px/1 "Gowun Dodum",sans-serif;color:var(--coral);display:none}
+.two .plus{display:block}
+.p2{display:none}.two .p2{display:flex}
+
+.spark{position:absolute;left:50%;top:50%;width:6px;height:6px;border-radius:50%;pointer-events:none;animation:fly .9s ease-out forwards}
+@keyframes fly{from{opacity:1;transform:translate(-50%,-50%)}to{opacity:0;transform:translate(calc(-50% + var(--x)),calc(-50% + var(--y))) scale(.4)}}
+
+.guide{min-height:22px;margin:2px 0 14px;font:14px/1.5 "Gowun Dodum",sans-serif;color:var(--sub);text-align:center;transition:opacity .3s}
+
+.modes{position:relative;display:grid;grid-template-columns:1fr 1fr;width:224px;height:44px;padding:0;border-radius:22px;background:#fff;border:1px solid var(--line)}
+.modes .pill{position:absolute;top:4px;left:4px;width:calc(50% - 4px);height:34px;border-radius:17px;background:var(--yellow);transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.modes.two-on .pill{transform:translateX(100%)}
+.modes button{position:relative;border:0;background:none;font:500 13.5px "Noto Sans KR",sans-serif;color:var(--sub);cursor:pointer;border-radius:22px;height:44px}
+.modes button[aria-pressed=true]{color:var(--ink)}
+
+.go{margin-top:12px;width:100%;max-width:320px;height:54px;border:0;border-radius:27px;background:var(--ink);color:#fff;font:700 16px "Noto Sans KR",sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:8px;transition:transform .15s}
+.go:active{transform:scale(.97)}
+.go svg{width:16px;height:16px}
+button:focus-visible{outline:2px solid var(--lilac);outline-offset:3px}
+
+.snd{position:fixed;top:10px;right:max(10px,calc(50% - 230px));width:44px;height:44px;border:0;background:none;color:var(--sub);cursor:pointer;display:flex;align-items:center;justify-content:center;border-radius:50%}
+.snd svg{width:20px;height:20px}
+.snd .off{display:none}.snd[aria-pressed=false] .on{display:none}.snd[aria-pressed=false] .off{display:block}
+.subs{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;max-width:320px;margin-top:8px}
+.subs button{height:44px;border:1px solid var(--line);border-radius:22px;background:rgba(255,255,255,.7);color:var(--ink);font:500 14px "Noto Sans KR",sans-serif;cursor:pointer;transition:opacity .3s}
+.subs button:disabled{opacity:.4;cursor:default}
+.lumi-ft{--ft:#9a978e;padding:12px 18px 16px;text-align:center;font-size:12px;line-height:1.7;color:var(--ft)}
+.lumi-ft a{color:inherit;font-weight:400;text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 45%,transparent);text-underline-offset:3px}
+
+@media (min-width:700px){.app{padding-top:48px}h1{font-size:30px}.stage{max-height:400px}}
+@media (prefers-reduced-motion:reduce){.glow.flash,.twinkle,.planet.pulse{animation:none}.word.in{animation-duration:.01s}.spark{display:none}}
+</style>
+</head>
+<body>
+<button class="snd" id="snd" type="button" aria-pressed="true" aria-label="소리 켜기·끄기">
+  <svg class="on" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8v4h3l4 3V5L6 8z" fill="currentColor" stroke="none"/><path d="M13 7.5a3.5 3.5 0 0 1 0 5M15.5 5a7 7 0 0 1 0 10"/></svg>
+  <svg class="off" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 8v4h3l4 3V5L6 8z" fill="currentColor" stroke="none"/><path d="M13 8l4 4M17 8l-4 4"/></svg>
+</button>
+<main class="app">
+  <header>
+    <h1>오늘의 글감</h1>
+    <p class="sub">단어 하나, 무한한 우주.</p>
+    <p class="desc">우주 속에서 무작위로 발견한 단어 하나가<br>나만의 이야기로 확장되는 글감 생성기.</p>
+  </header>
+
+  <section class="stage" aria-live="polite">
+    <svg viewBox="0 0 320 260" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+      <ellipse class="orbit" cx="160" cy="130" rx="150" ry="58" transform="rotate(-14 160 130)"/>
+      <ellipse class="orbit" cx="160" cy="130" rx="126" ry="112" stroke-dasharray="2 5"/>
+      <g fill="var(--ink)" opacity=".35">
+        <circle cx="42" cy="40" r="1.2" class="twinkle"/><circle cx="276" cy="34" r="1.4" class="twinkle" style="animation-delay:1s"/>
+        <circle cx="300" cy="230" r="1.1" class="twinkle" style="animation-delay:2s"/><circle cx="22" cy="214" r="1.3"/>
+        <circle cx="236" cy="246" r="1"/><circle cx="96" cy="6" r="1"/>
+      </g>
+      <path d="M262 74l2.2 5.8 5.8 2.2-5.8 2.2-2.2 5.8-2.2-5.8-5.8-2.2 5.8-2.2z" fill="var(--lilac)" class="twinkle"/>
+      <path d="M58 196l1.6 4.2 4.2 1.6-4.2 1.6-1.6 4.2-1.6-4.2-4.2-1.6 4.2-1.6z" fill="var(--coral)" class="twinkle" style="animation-delay:1.6s"/>
+    </svg>
+    <img class="moon" src="moon-coral.webp" alt="">
+    <img class="moon" src="moon-lilac.webp" alt="">
+    <img class="moon" src="moon-mint.webp" alt="">
+    <div class="planets" id="planets">
+      <div class="glow" id="glow"></div>
+      <div class="planet p1"><span class="word q" id="w1">?</span></div>
+      <span class="plus">+</span>
+      <div class="planet p2"><span class="word q" id="w2">?</span></div>
+    </div>
+  </section>
+
+  <p class="guide" id="guide">새로운 글감을 발견해 보세요.</p>
+
+  <div class="modes" id="modes" role="group" aria-label="단어 생성 모드">
+    <span class="pill"></span>
+    <button type="button" data-m="1" aria-pressed="true">단어 하나</button>
+    <button type="button" data-m="2" aria-pressed="false">두 단어 조합</button>
+  </div>
+
+  <button class="go" id="go" type="button">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="var(--yellow-d)"/></svg>
+    새로운 글감 발견하기
+  </button>
+
+  <div class="subs">
+    <button type="button" id="cpLink">링크 복사하기</button>
+    <button type="button" id="cpWord" disabled>글감 복사하기</button>
+  </div>
+
+  <footer class="lumi-ft">
+    쓸데없이 진심인 B급 콘텐츠<br>
+    오늘의 글감 × <a href="https://lumimori38.github.io/">©루미 오락실</a> · lumimori38
+  </footer>
+</main>
+
+<script>
+{
+  const FALLBACK = {
+    "일상 사물":"우산 창문 거울 열쇠 달력", "장소와 공간":"옥상 골목 정류장 다락방 도서관",
+    "사람과 관계":"약속 이웃 단짝 첫인사 안부", "감정과 심리":"기쁨 그리움 안도 용기 망설임",
+    "행동과 움직임":"산책 기다리다 줍다 헤매다 고백", "시간과 계절":"새벽 여름 자정 단풍 저물녘",
+    "자연과 환경":"파도 그림자 안개 소나기 노을", "감각과 신체":"온도 체온 손끝 발자국 향기",
+    "추상적 개념":"기억 자유 운명 침묵 우연", "문화와 취미":"여행 사진 일기 라디오 엽서",
+    "음식과 생활":"라면 귤 도시락 커피 붕어빵"
+  };
+  let WORDS = Object.entries(FALLBACK).flatMap(([c, ws]) => ws.split(" ").map(w => ({word:w, category:c, tags:[]})));
+  let BY = {}, CATS = [];
+  function index(){
+    BY = {};
+    WORDS.forEach(w => (BY[w.category] = BY[w.category] || []).push(w));
+    CATS = Object.keys(BY);
+  }
+  index();
+  fetch("words.json?v=1").then(r => r.json()).then(d => {
+    if (Array.isArray(d) && d.length > 100) { WORDS = d.filter(w => w && typeof w.word === "string" && w.word.trim()); index(); }
+  }).catch(() => {});
+
+  const GUIDES1 = ["오늘의 단어가 도착했어요.","이 단어에서 어떤 이야기가 시작될까요?","단어 하나를 오래 바라보세요.","오늘은 이 단어로부터 시작해 보세요.","어떤 이야기를 시작해도 좋아요."];
+  const GUIDES2 = ["두 단어가 함께 도착했어요.","두 단어 사이엔 어떤 이야기가 있을까요?","어떤 이야기를 시작해도 좋아요."];
+
+  const recentWords = [], recentSet = new Set(), recentCats = [], recentPairs = [];
+  const rand = n => Math.floor(Math.random() * n);
+
+  function pickCat(exclude){
+    let pool = CATS.filter(c => !exclude.includes(c) && !recentCats.slice(-3).includes(c));
+    if (!pool.length) pool = CATS.filter(c => !exclude.includes(c));
+    return pool[rand(pool.length)];
+  }
+  function pickWord(cat, exclude){
+    const list = BY[cat];
+    for (let i = 0; i < 30; i++){
+      const w = list[rand(list.length)];
+      if (!recentSet.has(w.word) && !exclude.includes(w.word)) return w;
+    }
+    const pool = list.filter(w => !exclude.includes(w.word));
+    return pool[rand(pool.length)];
+  }
+  const tagOf = w => (w.tags && w.tags[0]) || "";
+  const similar = (a, b) => a.word.includes(b.word.slice(0,2)) || b.word.includes(a.word.slice(0,2)) || (tagOf(a) && tagOf(a) === tagOf(b));
+  function remember(list){
+    const limit = Math.min(300, Math.floor(WORDS.length / 3));
+    list.forEach(w => { recentWords.push(w.word); recentSet.add(w.word); recentCats.push(w.category); });
+    while (recentWords.length > limit) recentSet.delete(recentWords.shift());
+    while (recentCats.length > 6) recentCats.shift();
+  }
+  function one(){ const w = pickWord(pickCat([]), []); remember([w]); return [w]; }
+  function two(){
+    let a, b;
+    for (let i = 0; i < 30; i++){
+      a = pickWord(pickCat([]), []);
+      b = pickWord(pickCat([a.category]), [a.word]);
+      const key = [a.word, b.word].sort().join("+");
+      if (similar(a, b) || recentPairs.includes(key)) continue;
+      recentPairs.push(key); if (recentPairs.length > 50) recentPairs.shift();
+      break;
+    }
+    remember([a, b]); return [a, b];
+  }
+
+  function splitLines(t){
+    const sp = [...t.matchAll(/ /g)].map(m => m.index);
+    let best = null;
+    sp.forEach(i => {
+      const a = t.slice(0, i), b = t.slice(i + 1), m = Math.max(a.length, b.length);
+      if (!best || m < best.m || (m === best.m && a.length > best.a.length)) best = {m, a, b};
+    });
+    return best ? best.a + "\n" + best.b : t;
+  }
+  function fit(el){
+    const text = el.dataset.text || el.textContent;
+    el.dataset.text = text;
+    el.textContent = text; el.style.fontSize = ""; el.style.whiteSpace = "nowrap";
+    const max = el.parentElement.clientWidth * .76, base = parseFloat(getComputedStyle(el).fontSize), min = base * .62;
+    let size = base;
+    const fits = () => el.scrollWidth <= max;
+    while (!fits() && size > min){ size -= 1; el.style.fontSize = size + "px"; }
+    if (!fits() && text.includes(" ")){
+      el.textContent = splitLines(text); el.style.whiteSpace = "pre"; size = base; el.style.fontSize = size + "px";
+      while (!fits() && size > min * .8){ size -= 1; el.style.fontSize = size + "px"; }
+    }
+  }
+  const $ = id => document.getElementById(id);
+
+  const SFX = (() => {
+    let ctx = null, out = null, on = true;
+    try { on = localStorage.getItem("today-word-sound") !== "off"; } catch (e) {}
+    const PENTA = [523.25, 587.33, 659.25, 783.99, 880, 1046.5, 1174.66, 1318.5];
+    function init(){
+      if (ctx) { if (ctx.state === "suspended") ctx.resume(); return true; }
+      const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return false;
+      try { if (navigator.audioSession) navigator.audioSession.type = "playback"; } catch (e) {}
+      ctx = new AC();
+      const sb = ctx.createBufferSource(); sb.buffer = ctx.createBuffer(1, 1, 22050); sb.connect(ctx.destination); sb.start(0);
+      if (ctx.state === "suspended") ctx.resume();
+      out = ctx.createGain(); out.gain.value = .5; out.connect(ctx.destination);
+      const d = ctx.createDelay(1), fb = ctx.createGain(), lp = ctx.createBiquadFilter(), wet = ctx.createGain();
+      d.delayTime.value = .32; fb.gain.value = .42; lp.type = "lowpass"; lp.frequency.value = 2200; wet.gain.value = .45;
+      out.connect(d); d.connect(lp); lp.connect(fb); fb.connect(d); lp.connect(wet); wet.connect(ctx.destination);
+      return true;
+    }
+    function tone(f, t, len, vol, type){
+      const o = ctx.createOscillator(), g = ctx.createGain();
+      o.type = type || "sine"; o.frequency.value = f;
+      g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + .02); g.gain.exponentialRampToValueAtTime(.0001, t + len);
+      o.connect(g); g.connect(out); o.start(t); o.stop(t + len + .05);
+    }
+    function bell(f, t){
+      tone(f, t, 1.8, .16); tone(f * 2, t, 1.1, .05); tone(f * 3.01, t, .6, .025, "triangle"); tone(f * 1.005, t, 1.8, .08);
+    }
+    function whoosh(t){
+      const n = ctx.sampleRate * .6, buf = ctx.createBuffer(1, n, ctx.sampleRate), ch = buf.getChannelData(0);
+      for (let i = 0; i < n; i++) ch[i] = Math.random() * 2 - 1;
+      const src = ctx.createBufferSource(), bp = ctx.createBiquadFilter(), g = ctx.createGain();
+      src.buffer = buf; bp.type = "bandpass"; bp.Q.value = 6;
+      bp.frequency.setValueAtTime(300, t); bp.frequency.exponentialRampToValueAtTime(3200, t + .45);
+      g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.09, t + .3); g.gain.linearRampToValueAtTime(0, t + .55);
+      src.connect(bp); bp.connect(g); g.connect(out); src.start(t);
+    }
+    return {
+      get on(){ return on; },
+      set on(v){ on = v; try { localStorage.setItem("today-word-sound", v ? "on" : "off"); } catch (e) {} },
+      unlock(){ if (on) init(); },
+      play(fn){
+        if (!on || !init()) return;
+        if (ctx.state === "running") fn(); else ctx.resume().then(fn).catch(() => {});
+      },
+      discover(count){ this.play(() => this._discover(count)); },
+      _discover(count){
+        const t = ctx.currentTime + .02, i = rand(5);
+        whoosh(t);
+        bell(PENTA[i], t + .2);
+        if (count === 2) bell(PENTA[i + 2], t + .48);
+      },
+      blip(){ this.play(() => this._blip()); },
+      _blip(){
+        const t = ctx.currentTime, o = ctx.createOscillator(), g = ctx.createGain();
+        o.frequency.setValueAtTime(620, t); o.frequency.exponentialRampToValueAtTime(980, t + .1);
+        g.gain.setValueAtTime(.07, t); g.gain.exponentialRampToValueAtTime(.0001, t + .16);
+        o.connect(g); g.connect(out); o.start(t); o.stop(t + .2);
+      },
+      resume(){ if (ctx && on && ctx.state === "suspended") ctx.resume(); }
+    };
+  })();
+  const planets = $("planets"), w1 = $("w1"), w2 = $("w2"), guide = $("guide"), modes = $("modes");
+  let mode = 1, busy = false, gi = -1, started = false, current = [];
+  const COLORS = ["var(--coral)","var(--lilac)","var(--mint)","var(--yellow-d)"];
+
+  function sparks(planet){
+    for (let i = 0; i < 9; i++){
+      const s = document.createElement("span"), a = (i / 9) * Math.PI * 2 + Math.random() * .5, d = planet.offsetWidth * .62 + Math.random() * 24;
+      s.className = "spark";
+      s.style.background = COLORS[i % 4];
+      s.style.setProperty("--x", Math.cos(a) * d + "px");
+      s.style.setProperty("--y", Math.sin(a) * d + "px");
+      planet.appendChild(s);
+      setTimeout(() => s.remove(), 950);
+    }
+  }
+  function show(el, text, delay){
+    setTimeout(() => {
+      el.dataset.text = text; el.textContent = text;
+      el.className = "word in";
+      fit(el);
+      const p = el.parentElement;
+      p.classList.remove("pulse"); void p.offsetWidth; p.classList.add("pulse");
+      sparks(p);
+    }, delay);
+  }
+  function discover(){
+    if (busy) return; busy = true;
+    started = true;
+    const list = mode === 1 ? one() : two();
+    current = list.map(w => w.word); $("cpWord").disabled = false;
+    SFX.discover(list.length);
+    [w1, w2].forEach(w => { if (w.textContent) w.className = "word out"; });
+    guide.style.opacity = 0;
+    const gl = $("glow"); gl.classList.remove("flash"); void gl.offsetWidth; gl.classList.add("flash");
+    setTimeout(() => {
+      show(w1, list[0].word, 0);
+      if (list[1]) show(w2, list[1].word, 280);
+      else { w2.textContent = ""; w2.className = "word"; }
+      const g = mode === 1 ? GUIDES1 : GUIDES2;
+      gi = (gi + 1 + rand(g.length - 1)) % g.length;
+      setTimeout(() => { guide.textContent = g[gi]; guide.style.opacity = 1; busy = false; }, list[1] ? 700 : 450);
+    }, 200);
+  }
+  modes.addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b || busy) return;
+    const m = +b.dataset.m; if (m === mode) return;
+    mode = m; SFX.unlock(); SFX.blip();
+    modes.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b));
+    modes.classList.toggle("two-on", m === 2);
+    planets.classList.toggle("two", m === 2);
+    if (!started) { w1.textContent = w2.textContent = "?"; return; }
+    current = [];
+    w1.textContent = ""; w2.textContent = ""; w1.className = w2.className = "word";
+    discover();
+  });
+  $("go").addEventListener("click", () => { SFX.unlock(); discover(); });
+
+  const stage = document.querySelector(".stage"), moonEls = [...document.querySelectorAll(".moon")];
+  const ORB = [
+    {rx:126, ry:112, rot:0,   T:64, ph:-1.57, size:18, flat:true},
+    {rx:150, ry:58,  rot:-14, T:46, ph:3.14,  size:28},
+    {rx:150, ry:58,  rot:-14, T:46, ph:0,     size:32}
+  ];
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function orbit(now){
+    const W = stage.clientWidth, H = stage.clientHeight, k = Math.min(W / 320, H / 260), ox = (W - 320 * k) / 2, oy = (H - 260 * k) / 2;
+    ORB.forEach((o, i) => {
+      const t = o.ph + (still ? 0 : now / 1000 / o.T * Math.PI * 2);
+      const ex = o.rx * Math.cos(t), ey = o.ry * Math.sin(t), a = o.rot * Math.PI / 180;
+      const x = 160 + ex * Math.cos(a) - ey * Math.sin(a), y = 130 + ex * Math.sin(a) + ey * Math.cos(a);
+      const front = Math.sin(t), sc = o.flat ? 1 : .82 + .18 * (front + 1) / 2, px = o.size * k * sc;
+      const el = moonEls[i];
+      el.style.width = el.style.height = px + "px";
+      el.style.transform = `translate(${ox + x * k - px / 2}px,${oy + y * k - px / 2}px)`;
+      el.style.zIndex = !o.flat && front > 0 && mode === 1 ? 2 : 0;
+    });
+    if (!still) requestAnimationFrame(orbit);
+  }
+  requestAnimationFrame(orbit);
+  if (still) addEventListener("resize", () => orbit(0));
+
+  const URL = "https://lumimori38.github.io/today-word/", TAGS = "#루미오락실 #오늘의글감 #글쓰기";
+  async function copyText(text, btn){
+    let ok = false;
+    try { await navigator.clipboard.writeText(text); ok = true; } catch (e) {
+      const t = document.createElement("textarea"); t.value = text; t.setAttribute("readonly", ""); t.style.cssText = "position:fixed;top:0;opacity:0";
+      document.body.appendChild(t); t.select(); t.setSelectionRange(0, text.length);
+      try { ok = document.execCommand("copy"); } catch (e2) {} t.remove();
+    }
+    if (!btn.dataset.label) btn.dataset.label = btn.textContent;
+    btn.textContent = ok ? "복사 완료!" : "복사가 안 됐어요";
+    clearTimeout(btn._t); btn._t = setTimeout(() => btn.textContent = btn.dataset.label, 1500);
+  }
+  $("cpLink").addEventListener("click", e => copyText(`[오늘의 글감] 단어 하나, 무한한 우주.\n\n🔗 ${URL}\n\n${TAGS}`, e.currentTarget));
+  $("cpWord").addEventListener("click", e => {
+    if (!current.length) return;
+    copyText(`[오늘의 글감] 단어 하나, 무한한 우주.\n\n- ${current.join(", ")}\n🔗 ${URL}\n\n${TAGS}`, e.currentTarget);
+  });
+  const snd = $("snd");
+  snd.setAttribute("aria-pressed", SFX.on);
+  snd.addEventListener("click", () => { SFX.on = !SFX.on; snd.setAttribute("aria-pressed", SFX.on); if (SFX.on) { SFX.unlock(); SFX.blip(); } });
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) SFX.resume(); });
+
+}
+</script>
+</body>
+</html>
